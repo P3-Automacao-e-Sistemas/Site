@@ -1,0 +1,26 @@
+# P3 Automação
+
+> Empresa com 13 anos de mercado em painéis elétricos de baixa tensão e automação industrial (painel + software), sediada em Campinas-SP (bairro Proença), Brasil. Atende indústrias finais e grandes plantas. Projeta, monta, programa (CLP, IHM, supervisório) e testa painéis, e oferece assistência técnica e manutenção.
+
+## Páginas principais
+- [Montagem de painéis elétricos](https://p3automacao.com/paineis.html): tipos de painel, fotos de painéis montados, normas e perguntas frequentes.
+- [Soluções](https://p3automacao.com/solucoes.html): painel + software, projetos, redes industriais, comissionamento, assistência técnica e manutenção.
+- [Empresa](https://p3automacao.com/empresa.html): quem é a P3 Automação.
+- [Pedir orçamento](https://p3automacao.com/contato.html): o que enviar e formulário.
+
+## O que a P3 faz
+- Painel completo: A P3 projeta, especifica o material, monta, programa e testa o painel, e entrega pronto para instalar.
+- Montagem com material do cliente: Montagem e testes do painel com o material fornecido pelo cliente.
+- Montagem de painéis elétricos de baixa tensão: Painéis de comando e automação com CLP, IHM e supervisório, painéis de inversores e centros de controle de motores.
+- Projeto de painéis e instalações elétricas e de automação: Projetos com base em NBR 5410, NR-10, IEC 60079, IEC 60439 e IEC 60617, com desenhos técnicos, diagramas, listas e folhas de dados.
+- Software de automação industrial: CLP, IHM, sistemas supervisórios, banco de dados, relatórios gerenciais e integração com ERP.
+- Redes industriais: Dimensionamento, especificação, projeto, comissionamento, suporte e diagnóstico.
+- Comissionamento e start-up: Testes de aceitação de fábrica (TAF) e em campo (TAC), testes de painéis e start-up de sistemas.
+- Assistência técnica e contratos de manutenção: Assistência em CLPs, supervisórios, IHMs e redes industriais, com contratos de manutenção sob medida.
+
+## Contato
+- Endereço: Rua Alan Kardec, 75, Proença, Campinas-SP, CEP 13026-130
+- Telefone: +55 (19) 3308-6797
+- WhatsApp comercial: +55 19 98460-2371 (https://wa.me/5519984602371?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20P3%20Automa%C3%A7%C3%A3o%20e%20gostaria%20de%20um%20or%C3%A7amento.)
+- E-mail: comercial@p3automacao.com
+- Site: https://p3automacao.com
