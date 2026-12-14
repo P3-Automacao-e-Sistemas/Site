@@ -1,0 +1,86 @@
+# P3 Automação (conteúdo completo do site)
+
+> Fornecedora completa de sistemas de automação industrial, com 13 anos de mercado e sede em Campinas-SP, Brasil. Última atualização: 2026-12-14.
+
+## Quem é a P3 Automação
+A P3 Automação atende indústrias finais e grandes plantas com painéis elétricos e sistemas de automação. Tem 13 anos de mercado (fundada em 2013). A mesma equipe conduz o trabalho do levantamento ao suporte remoto. Também atua como fornecedora em projetos conduzidos por grandes empresas de serviços e engenharia. A sede fica em Campinas-SP, no bairro Proença; projeto, bancada de montagem e programação trabalham no mesmo lugar, e é possível agendar uma visita.
+
+## Proposta de valor
+- Um responsável do início ao fim: Você fala com uma equipe só. Não precisa coordenar o fornecedor do painel, o do software e o da instalação.
+- Testado na P3 antes de chegar à planta: Quem monta também programa e testa. O painel passa pelo teste de aceitação de fábrica antes da instalação.
+- Etapas planejadas juntas: Projeto, montagem, software e campo ficam com a mesma equipe, sem espera entre fornecedores.
+- Suporte de quem conhece o sistema: Depois da partida, o suporte remoto e a assistência técnica ficam com quem projetou e montou.
+
+## As 8 etapas
+1. Levantamento: Visita técnica e coleta de requisitos, cargas e I/O. O resultado é um escopo claro e uma proposta.
+2. Projeto: Projeto elétrico e de automação, com diagramas, listas de material e folhas de dados.
+3. Montagem de painéis: Painéis de baixa tensão montados na bancada da P3, em Campinas.
+4. Software: CLP, IHM, supervisório, redes industriais e integração com ERP, programados junto com o painel.
+5. Instalação: Instalação do painel e dos equipamentos na planta, de acordo com o projeto.
+6. Comissionamento: Testes de aceitação de fábrica (TAF) e em campo (TAC) e comissionamento da instrumentação.
+7. Start-up: Partida do sistema com a equipe que o projetou e montou.
+8. Suporte remoto: Suporte remoto e assistência técnica aos sistemas de automação, com contratos de manutenção sob medida.
+
+## Como contratar
+- Sistema completo: do levantamento ao suporte remoto, com um responsável e um contrato.
+- Painel completo: a P3 projeta, especifica o material, monta, programa e testa; o cliente recebe o painel pronto para instalar.
+- Só a etapa que o cliente precisa: montagem com material do cliente, engenharia, software, comissionamento ou suporte.
+
+## Painéis elétricos
+- Painéis de comando e automação com CLP, IHM e supervisório.
+- Painéis de inversores de frequência.
+- Centros de controle de motores (CCM).
+- Painéis de skid e de comando de bombas; caixas em aço inox identificadas com a etiqueta P3.
+- Acompanham o painel: diagramas, listas de material e folhas de dados, testes de painel e aceitação de fábrica (TAF); teste em campo (TAC) e start-up quando contratados.
+- Normas que orientam os projetos: NBR 5410, NR-10, IEC 60079, IEC 60439, IEC 60617.
+
+## Software e redes
+- CLP, IHM e sistemas supervisórios; banco de dados e relatórios gerenciais; integração com ERP.
+- Redes industriais: Profibus, ProfiNet, Hart, ControlNet, DeviceNet, EtherNet/IP, Modbus, ASi.
+
+## Campo e pós-venda
+- Instalação de painéis e equipamentos na planta.
+- Testes de aceitação de fábrica (TAF) e em campo (TAC); comissionamento de instrumentação de campo; start-up.
+- Suporte remoto, assistência técnica em CLPs, supervisórios e IHMs, e contratos de manutenção sob medida.
+
+## Fabricantes com quem a P3 trabalha
+Altus, Phoenix Contact, Siemens, WEG e iobee.
+
+## Perguntas frequentes
+### A P3 faz o projeto completo, da ideia ao sistema funcionando?
+Sim. A P3 cobre levantamento, projeto, montagem de painéis, desenvolvimento de software, instalação, comissionamento, start-up e suporte remoto. O cliente também pode contratar só a etapa de que precisa.
+
+### A P3 Automação faz montagem de painéis elétricos?
+Sim. A P3 monta painéis elétricos de baixa tensão, incluindo painéis de comando e automação com CLP, IHM e supervisório, painéis de inversores e CCM, além de projetar e testar.
+
+### A P3 monta painéis com o material do cliente?
+Sim. Além do painel completo, a P3 faz a montagem e os testes com o material fornecido pelo cliente.
+
+### A P3 projeta os painéis também?
+Sim. Os projetos de painéis e instalações de elétrica e automação seguem normas como NBR 5410, NR-10, IEC 60079, IEC 60439 e IEC 60617, com desenhos técnicos, diagramas, listas e folhas de dados.
+
+### A P3 desenvolve software de automação?
+Sim. A P3 programa CLPs, IHMs e sistemas supervisórios, e faz banco de dados, relatórios gerenciais, redes industriais e integração com ERP.
+
+### A P3 testa e comissiona os painéis?
+Sim. A P3 faz testes de painéis, testes de aceitação de fábrica (TAF) e em campo (TAC) e start-up de sistemas.
+
+### A P3 oferece suporte remoto para sistemas de automação?
+Sim. A P3 oferece suporte remoto e assistência técnica para CLPs, IHMs, supervisórios e redes industriais, com contratos de manutenção sob medida.
+
+### Há quanto tempo a P3 Automação atua?
+A P3 Automação tem 13 anos de mercado em painéis elétricos e automação industrial, com sede em Campinas-SP.
+
+### Onde fica a P3 Automação?
+Em Campinas-SP, na Rua Alan Kardec, 75, bairro Proença, CEP 13026-130.
+
+### Como pedir um orçamento de painel elétrico?
+Pelo formulário em p3automacao.com/contato.html, pelo e-mail comercial@p3automacao.com, pelo telefone +55 (19) 3308-6797 ou pelo WhatsApp (19) 98460-2371. Envie a lista de cargas ou de I/O, o projeto ou a descrição da aplicação.
+
+## Contato
+- Endereço: Rua Alan Kardec, 75, Proença, Campinas-SP, CEP 13026-130
+- Telefone: +55 (19) 3308-6797
+- WhatsApp comercial: +55 19 98460-2371 (https://wa.me/5519984602371?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20P3%20Automa%C3%A7%C3%A3o%20e%20gostaria%20de%20um%20or%C3%A7amento.)
+- E-mail: comercial@p3automacao.com
+- Mapa: https://www.google.com/maps/search/?api=1&query=Rua+Alan+Kardec+75+Proenca+Campinas+SP
+- Site: https://p3automacao.com
