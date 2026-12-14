@@ -1,6 +1,6 @@
 # P3 Automação
 
-> Empresa com 13 anos de mercado em painéis elétricos de baixa tensão e automação industrial (painel + software), sediada em Campinas-SP (bairro Proença), Brasil. Atende indústrias finais e grandes plantas. Projeta, monta, programa (CLP, IHM, supervisório) e testa painéis, e oferece assistência técnica e manutenção.
+> Fornecedora completa de sistemas de automação industrial, com 13 anos de mercado e sede em Campinas-SP (bairro Proença), Brasil. Cobre levantamento, projeto, montagem de painéis elétricos, software (CLP, IHM, supervisório), instalação, comissionamento, start-up e suporte remoto. Atende indústrias finais e grandes plantas.
 
 ## Páginas principais
 - [Montagem de painéis elétricos](https://p3automacao.com/paineis.html): tipos de painel, fotos de painéis montados, normas e perguntas frequentes.
@@ -16,7 +16,9 @@
 - Software de automação industrial: CLP, IHM, sistemas supervisórios, banco de dados, relatórios gerenciais e integração com ERP.
 - Redes industriais: Dimensionamento, especificação, projeto, comissionamento, suporte e diagnóstico.
 - Comissionamento e start-up: Testes de aceitação de fábrica (TAF) e em campo (TAC), testes de painéis e start-up de sistemas.
-- Assistência técnica e contratos de manutenção: Assistência em CLPs, supervisórios, IHMs e redes industriais, com contratos de manutenção sob medida.
+- Levantamento técnico: Visita, coleta de requisitos, cargas e I/O para definir o escopo.
+- Instalação em campo: Instalação de painéis e equipamentos de automação na planta do cliente.
+- Suporte remoto e assistência técnica: Suporte remoto a sistemas de automação, assistência em CLPs, supervisórios, IHMs e redes industriais, e contratos de manutenção sob medida.
 
 ## Contato
 - Endereço: Rua Alan Kardec, 75, Proença, Campinas-SP, CEP 13026-130
